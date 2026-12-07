@@ -22,7 +22,7 @@ export function Contacts() {
   }, []);
 
   return (
-    <section id="kontakty" className="scroll-mt-6 border-b border-line">
+    <section id="kontakty" className="scroll-mt-6 border-b border-line pb-24 md:pb-0">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-16 md:py-20 lg:grid-cols-2 lg:items-start">
         <div>
           <p className="text-sm font-medium tracking-[0.16em] text-brass uppercase">Левый берег</p>

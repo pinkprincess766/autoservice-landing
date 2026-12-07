@@ -1,5 +1,6 @@
 import { BookingForm } from "./components/BookingForm.tsx";
 import { Contacts } from "./components/Contacts.tsx";
+import { Faq } from "./components/Faq.tsx";
 import { Footer } from "./components/Footer.tsx";
 import { Header } from "./components/Header.tsx";
 import { Hero } from "./components/Hero.tsx";
@@ -26,6 +27,7 @@ export default function App() {
         <HowItWorks />
         <Reviews />
         <Contacts />
+        <Faq />
         <BookingForm />
       </main>
       <Footer />
